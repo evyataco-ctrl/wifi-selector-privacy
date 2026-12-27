@@ -57,7 +57,7 @@ If we update this Privacy Policy, the new version will be posted on this page wi
 
 ## 7. Contact Us
 If you have any questions about this Privacy Policy, please contact:  
-**Email:** `[REPLACE_WITH_YOUR_SUPPORT_EMAIL]`
+**Email:** `[evyco111@gmail.com]`
 
 ---
 ---
